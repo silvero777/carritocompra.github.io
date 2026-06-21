@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carrito de Compras Profesional</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</head>
+<body>
+  <header>
+    <h1>Carrito de Compras Profesional</h1>
+    <p>Simula una tienda online funcional con persistencia de datos.</p>
+  </header>
+
+  <main>
+    <section class="panel">
+      <div class="card">
+        <h2>Productos</h2>
+        <label for="filtro">Buscar producto</label>
+        <input type="text" id="filtro" placeholder="Escribe el nombre..." />
+        <div id="productos" class="lista"></div>
+      </div>
+
+      <div class="card">
+        <h2>Carrito</h2>
+        <div id="carrito" class="lista"></div>
+        <div class="resumen">
+          <span>Total:</span>
+          <strong id="total">$0</strong>
+        </div>
+        <button id="vaciarCarrito" class="button secondary">Vaciar carrito</button>
+        <button id="generarPdf" class="button primary">Generar comprobante PDF</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Los datos del carrito se mantienen en localStorage.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
